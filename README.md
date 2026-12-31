@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="CosmoPH logo" width="420">
+</p>
+
 # CosmoPH
 
 **Topological Data Analysis for Cosmic Microwave Background Maps**
